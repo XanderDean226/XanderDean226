@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yo, I'm XanderDean226 🐛
 
-<!--
-**XanderDean226/XanderDean226** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · native Slovak, fluent Hebrew
 
-Here are some ideas to get you started:
+> Database engineer — Norwegian native, English speaker — drones 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `JavaScript` · `Julia` · `TypeScript & Next.js` · `Ruby` · `Kotlin` · `Python & pandas`
+
+### Random fact
+
+- ⚡ I own more keyboards than desks.
+
+### Who am I
+
+- 🎯 Interested in distributed systems and Python
+- ⚡ Loves tabletop RPGs and philosophy
+- 🔭 Currently building a small CLI tool
+- 🗣️ Speaks Vietnamese
+
+_Always happy to talk shop._
